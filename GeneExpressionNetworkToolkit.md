@@ -1,7 +1,8 @@
-GeneExpressionNetworkToolkit
+#GeneExpressionNetworkToolkit
 
 ## To-Do
 - Dependency packages
- - R
- - Bioconductor
+ --R
+ -- Bioconductor
+- Flow of Code
 - Simulation Dataset (small)
