@@ -2,7 +2,7 @@
 
 ## To-Do
 - Dependency packages
-    -R
+    - R
     - Bioconductor
 - Flow of Code
 - Simulation Dataset (small)
